@@ -1,0 +1,35 @@
+# Build outputs
+build/
+build-cmake/
+out/
+x64/
+Debug/
+Release/
+scratch/
+
+# Compiled binaries & libraries
+*.exe
+*.dll
+*.lib
+*.exp
+*.obj
+*.o
+*.pdb
+*.ilk
+*.idb
+
+# Visual Studio / IDE
+.vs/
+*.vcxproj.user
+*.suo
+*.sln.docstates
+.vscode/
+
+# Model artifacts, logs, and generated data
+*.kmodel
+*.weights
+*.npy
+*.bmp
+*.csv
+*.log
+*.err
